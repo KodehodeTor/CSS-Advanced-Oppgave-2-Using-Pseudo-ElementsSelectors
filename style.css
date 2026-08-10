@@ -11,5 +11,4 @@ Oppgave 2.4: Bruk :not() til å ekskludere et element fra styling. */
 /*  Oppgave 1.1: Legg til en dekorativ linje før overskriften ved å bruke ::before. */
 h1::before {
   content: "✅";
-  color: #3b82f6;
 }
