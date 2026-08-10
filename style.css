@@ -46,5 +46,10 @@ div:first-child {
 }
 
 div:last-child {
-  color: red;
+  color: rgb(55, 255, 0);
+}
+
+/* Oppgave 2.4 */
+div:not(.ignore) {
+  background-color: lightcoral;
 }
