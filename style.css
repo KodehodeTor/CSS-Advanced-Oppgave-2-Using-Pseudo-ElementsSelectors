@@ -22,3 +22,8 @@ li::after {
   font-size: 35px;
   font-weight: bolder;
 }
+/* Oppgave 2.1 */
+li:nth-child(odd) {
+  background-color: steelblue;
+  color: white;
+}
