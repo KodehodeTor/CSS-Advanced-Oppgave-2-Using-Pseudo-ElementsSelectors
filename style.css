@@ -39,3 +39,12 @@ button:hover {
   transform: scale(1.2);
   background-color: lightgreen;
 }
+
+/* Oppgave 2.3 */
+div:first-child {
+  color: green;
+}
+
+div:last-child {
+  color: red;
+}
