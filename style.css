@@ -12,3 +12,8 @@ Oppgave 2.4: Bruk :not() til å ekskludere et element fra styling. */
 h1::before {
   content: "✅";
 }
+
+/* Oppgave 1.2: Legg til en stjerne etter hvert listeelement ved å bruke ::after. */
+li::after {
+  content: "⭐";
+}
